@@ -1,3 +1,11 @@
+# Project Helios • HESL research
+
+**1 January 2027** — The active private experiment uses a Bitcoin Core fork with native HESL. All Base token and exchange studies below are historical. There is no live sale, migration, public blockchain or official market. No test balances carry forward.
+
+[Read the current whitepaper and roadmap](https://killefferluke-ops.github.io/hesl-research/) or [open the earlier Base study](archive-base.html).
+
+## Archived introduction from December 2026
+
 # HESL • Payments research
 
 Helios Ledger is a working name. This public record explains a proposed payment experiment for a Luuk Novels collector collection. No public token, contract address, sale, wallet connection or conversion is offered here.
@@ -9,11 +17,11 @@ Helios Ledger is a working name. This public record explains a proposed payment 
 - [Decision record and pilot criteria](PILOT.md)
 - [All revenue hypotheses](MODELS.md)
 - [215 source entries and access notes](SOURCES.md)
-- [Static page source](index.html)
+- [Static page source](archive-base.html)
 
 ## How to verify this record
 
-Open index.html with emblem.png in the same folder. No build step or dependencies. Inspect network requests before following external links. The calculator uses hypothetical USD values. It does not fetch prices or sign transactions.
+Open archive-base.html with emblem.png in the same folder. No build step or dependencies. Inspect network requests before following external links. The calculator uses hypothetical USD values. It does not fetch prices or sign transactions.
 
 Publish dated revisions with reason, evidence, test environment, failures and conflicts of interest. Describe any issuer controls, supply allocation, privileged roles, code review scope and verified addresses before any future economic launch. No endorsement or exchange support is implied. This repository covers documentation only and excludes the private development tree.
 
